@@ -1,0 +1,14 @@
+.reveal { opacity: 0; transform: translateY(10px); transition: opacity 260ms cubic-bezier(.2,.6,0,1), transform 260ms cubic-bezier(.2,.6,0,1); }
+.reveal--visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce){
+  .reveal{ transition: none; transform:none }
+}
+
+.img-zoom {
+  overflow:hidden; border-radius: var(--radius);
+}
+.img-zoom img{
+  transition: transform 300ms cubic-bezier(.2,.6,0,1);
+  display:block; width:100%; height:auto;
+}
+.img-zoom:hover img{ transform: scale(1.03) }

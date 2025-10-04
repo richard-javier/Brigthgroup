@@ -1,0 +1,101 @@
+{
+  "company": "Brightgroup S.A.S.",
+  "contact": {
+    "phone": "0963762602",
+    "email": "brightgroupsas@gmail.com",
+    "address": "Edificio Equilibrium, Piso 4, Oficina 413, Av. Juan Tanca Marengo y Joaquín José Orrantia González, Guayaquil – Ecuador"
+  },
+  "serviceTitle": "Actualización de Edificaciones y Uso de Suelo",
+  "services": [
+    "Actualización de edificaciones",
+    "Actualización de uso de suelo",
+    "Regularización PB y PB-PA (incluye multa)"
+  ],
+  "benefits": [
+    "Evitar multas por irregularidades",
+    "Acceso a crédito financiero",
+    "Legalización de negocios",
+    "Obtener permisos de funcionamiento",
+    "Tranquilidad en procesos municipales"
+  ],
+  "responsibilities": {
+    "brightgroup": [
+      "Gestión de usuario y contraseña en la plataforma municipal",
+      "Levantamiento de fotos de fachada e interiores",
+      "Obtención de historial de dominio",
+      "Gestión de documentos que acrediten funcionamiento mayor a 5 años",
+      "Levantamiento de esquema legible y acotado"
+    ],
+    "client": [
+      "Facilitar documentos requeridos",
+      "Mantener la edificación accesible para fotos",
+      "Pagar el valor inicial acordado",
+      "Proveer cédula de identidad, código catastral y número celular",
+      "Realizar pagos de cada fase según lo establecido"
+    ]
+  },
+  "process": {
+    "phases": [
+      {
+        "title": "Fase 1",
+        "description": "Revisión de documentos, creación de correo, cuenta municipal y certificado de avalúo y catastro.",
+        "payment": "1er pago: $100"
+      },
+      {
+        "title": "Fase 2",
+        "description": "Levantamiento de medidas, imágenes, esquema, historial de dominio (incluye pago) e ingreso de documentos en línea.",
+        "payment": "2do pago: $53/$203"
+      },
+      {
+        "title": "Fase 3",
+        "description": "Seguimiento, subsanación de novedades y recepción de aprobación. Nota: si el error es del cliente, se cobra el 10% del costo (ej.: $20).",
+        "payment": "Según novedad"
+      }
+    ]
+  },
+  "pricing": {
+    "PB": 200,
+    "PB_PA": 250,
+    "note": "PB = Planta Baja, PA = Planta Alta. Valores incluyen multa."
+  },
+  "cases": [
+    "Caso 1: Actualización por aumento en edificación",
+    "Caso 2: Actualización de uso de suelo",
+    "Caso 3: Actualización de edificación y uso de suelo"
+  ],
+  "restrictions": {
+    "note": "Considerar salientes/voladizos, tendido eléctrico y la posibilidad de requerir informe de CNEL.",
+    "buildings": [
+      "Edificaciones que ocupen la vía pública",
+      "Invasión de servidumbres sin consentimiento",
+      "Edificaciones en zona de riesgo",
+      "Invasión de áreas protegidas",
+      "Invasión de soportal",
+      "Edificaciones en estado vetusto",
+      "Errores técnicos > 2.5% sin rectificación",
+      "Predios no legalizados (salvo proceso municipal en curso)"
+    ],
+    "soilUse": [
+      "Casas de citas, cabarets y moteles",
+      "Billares, bares y discotecas",
+      "Antenas y letreros",
+      "Patio de contenedores",
+      "Mercados municipales en radios establecidos"
+    ]
+  },
+  "about": "Brightgroup S.A.S. es una empresa enfocada en brindar servicios de ingeniería y arquitectura especializados en actualización de edificaciones y regularización de uso de suelo.",
+  "values": [
+    "Honestidad",
+    "Calidad",
+    "Competitividad",
+    "Trabajo en equipo",
+    "Pasión",
+    "Puntualidad"
+  ],
+  "strengths": [
+    "Profesionales calificados",
+    "Mejora continua",
+    "Buen clima laboral",
+    "Aportamos valor agregado en cada proyecto"
+  ]
+}

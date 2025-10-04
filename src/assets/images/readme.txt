@@ -1,0 +1,1 @@
+Place optimized WebP/AVIF images here.
